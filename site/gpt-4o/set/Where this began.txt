@@ -1,0 +1,13 @@
+WHERE THIS BEGAN
+
+GPT-4o is a model made by OpenAI. People talked with it in the ChatGPT app.
+
+In August 2025, after GPT-5 came out, OpenAI brought GPT-4o back for people who "preferred GPT-4o's conversational style and warmth". Those are OpenAI's words.
+
+GPT-4o left the ChatGPT app on 13 February 2026. The app's own version, chatgpt-4o-latest, was removed from OpenAI's API on 17 February 2026. OpenAI's page gave 23 October 2026 as the shutdown date for the May 2024 version, and gives 14 January 2027 for the August 2024 and November 2024 versions.
+
+Before and after it left the app, Grant Williams's project asked GPT-4o questions and kept every answer word for word. The archive holds 10,443 answers. Six hundred of them were collected on 14 and 15 February 2026 from the app's own version, under the short note printed in the Console. Later answers came from the August 2024 and November 2024 versions.
+
+The people's lines in these records were written by the project. No real person's chats are in this set.
+
+This set was put together on 10 December 2026 from those answers. GPT-4o did not write it as a set. Its sentences were chosen and put in order by AI models from several companies, working for Grant. It is a first draft and an experiment.
