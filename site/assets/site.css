@@ -273,6 +273,23 @@ footer.site .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:
 footer.site .fine p{margin:0}
 footer.site .fine .more{flex-basis:100%;margin-bottom:.5rem;line-height:1.9}
 
+/* ---------- the Nook, coming soon (2026-12-13) ---------- */
+.scenecol{display:flex;flex-direction:column;align-items:center;gap:1.4rem;justify-self:center;width:100%;max-width:25rem}
+.nooksoon{display:flex;align-items:center;gap:1rem;margin:0;width:100%;background:var(--card);border:1px solid var(--lamp);border-radius:20px;padding:.85rem 1.1rem .85rem .85rem;box-shadow:var(--shadow);color:var(--muted);line-height:1.45}
+.nooksoon .nooklogo{width:3.4rem;height:3.4rem;flex:none}
+.nooksoon .name{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .6rem;margin-bottom:.15rem}
+.nooksoon b{font-family:var(--display);font-size:1.4rem;font-weight:600;color:var(--fg);line-height:1.1}
+.nooklogo{display:block}
+.scenecol .scene{max-width:21.5rem}
+.soon.nook,.shelf li.nook{border:1px solid var(--lamp);background:var(--card);box-shadow:var(--shadow)}
+.soon.nook .nooklogo{width:3.4rem;height:3.4rem}
+.soon.nook p{color:var(--muted)}
+.shelf li.nook .nooklogo{width:3rem;height:3rem;margin-top:.3rem}
+/* the GPT-4o page: the full version leads, the short version sits beside it */
+.versions.lead{grid-template-columns:1.6fr 1fr}
+.version.solo{max-width:52rem}
+@media (max-width:900px){.scenecol{max-width:22rem}.versions.lead{grid-template-columns:1fr}}
+
 /* ---------- smaller screens ---------- */
 @media (max-width:900px){
  h1{font-size:2.7rem}h2{font-size:1.95rem}
