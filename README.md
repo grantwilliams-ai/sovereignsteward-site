@@ -1,6 +1,6 @@
 # sovereignsteward.ai
 
-The website of Sovereign Steward: tools and reading for people who look after an AI companion through a change of home.
+The website of Sovereign Steward: tools and reading for people who look after an AI they care about through a change of home.
 
 `site/` is what gets published. Pages are hand-written HTML with one stylesheet, no build step and no frameworks. Nothing
 loads from another site except Cloudflare's visit counter. `functions/` and `lib/` hold the small receiver for the "Tell us how it went" form.
