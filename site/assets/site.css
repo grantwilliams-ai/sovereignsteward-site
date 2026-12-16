@@ -261,17 +261,17 @@ textarea{min-height:7rem;resize:vertical}
 .aside .bigspot{width:7.5rem;height:7.5rem;color:var(--link);margin-bottom:1.2rem;display:block}
 
 /* ---------- footer ---------- */
-footer.site{border-top:1px solid var(--line);padding:3rem 0 3.2rem;color:var(--muted);background:var(--bg2)}
+footer.site{border-top:1px solid var(--line);padding:2.2rem 0 2.4rem;color:var(--muted);background:var(--bg2)}
 footer.site .wrap{display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:start}
-footer.site .brand .mark{width:3rem;height:3rem}
-footer.site .wordmark{font-size:2.4rem}
+footer.site .brand .mark{width:2.4rem;height:2.4rem}
+footer.site .wordmark{font-size:1.9rem}
 footer.site p{margin:.35rem 0 0}
-footer.site .line{margin-top:.9rem;color:var(--fg);font-family:var(--display);font-size:1.25rem;font-weight:500;font-style:italic}
-footer.site nav{display:grid;gap:.45rem;justify-items:start}
+footer.site .line{margin-top:.9rem;color:var(--fg);font-family:var(--display);font-size:1.1rem;font-weight:500;font-style:italic}
+footer.site nav{display:grid;gap:.35rem;justify-items:start;font-size:.95rem}
 footer.site nav a{color:var(--fg);text-decoration:none}footer.site nav a:hover{text-decoration:underline}
-footer.site .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:space-between}
+footer.site .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1rem;font-size:.9rem;line-height:1.6;display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:space-between}
 footer.site .fine p{margin:0}
-footer.site .fine .more{flex-basis:100%;margin-bottom:.5rem;line-height:1.9}
+footer.site .fine .more{flex-basis:100%;margin-bottom:.4rem;line-height:1.8}
 
 /* ---------- the Nook, coming soon (2026-12-13) ---------- */
 .scenecol{display:flex;flex-direction:column;align-items:center;gap:1.4rem;justify-self:center;width:100%;max-width:25rem}
@@ -312,7 +312,7 @@ footer.site .fine .more{flex-basis:100%;margin-bottom:.5rem;line-height:1.9}
  .wrap{padding:0 1.15rem}
  h1{font-size:2.45rem}
  .wordmark{font-size:1.5rem}.brand .mark{width:2rem;height:2rem}
- footer.site .wordmark{font-size:1.9rem}
+ footer.site .wordmark{font-size:1.7rem}
  .product{grid-template-columns:1fr;padding:1.4rem;gap:.9rem}
  .spot{width:4.2rem;height:4.2rem}.spot svg{width:2.4rem;height:2.4rem}
  .steps3 li:nth-child(2){margin-left:.6rem}.steps3 li:nth-child(3){margin-left:1.2rem}.steps3 li:nth-child(4){margin-left:1.8rem}
