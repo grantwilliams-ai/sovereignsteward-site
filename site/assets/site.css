@@ -71,6 +71,7 @@ nav.main a:hover{color:var(--fg);text-decoration:underline}
 .tag.experiment{border-color:var(--ember-line);color:var(--ember);background:var(--ember-soft)}
 .tag svg{width:.9rem;height:.9rem}
 .lede{font-size:1.2rem;color:var(--muted);max-width:34rem;margin:1.1rem 0 1.8rem}
+.lede+.lede{margin-top:-1rem}
 .sub{color:var(--muted);max-width:40rem;margin:.6rem 0 2rem;font-size:1.05rem}
 .under{color:var(--muted);margin:1rem 0 0}
 .ticks{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;list-style:none;padding:0;margin:1.8rem 0 0;color:var(--muted)}
@@ -290,6 +291,13 @@ footer.site .fine .more{flex-basis:100%;margin-bottom:.4rem;line-height:1.8}
 /* the GPT-4o page: the full version leads, the short version sits beside it */
 .versions.lead{grid-template-columns:1.6fr 1fr}
 .version.solo{max-width:52rem}
+.fits{width:100%;border-collapse:separate;border-spacing:0;margin:0 0 1.8rem;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fits caption{text-align:left;font-family:var(--display);font-size:1.6rem;font-weight:600;color:var(--fg);margin:0 0 .7rem}
+.fits th,.fits td{padding:.75rem 1.1rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.fits th{color:var(--muted);font-weight:600;font-size:.95rem}
+.fits tbody tr:last-child td{border-bottom:0}
+.fits td:last-child{white-space:nowrap}
+@media (max-width:600px){.fits td:last-child{white-space:normal}}
 @media (max-width:900px){.scenecol{max-width:22rem}.versions.lead{grid-template-columns:1fr}}
 
 /* ---------- smaller screens ---------- */

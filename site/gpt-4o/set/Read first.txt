@@ -1,6 +1,6 @@
 GPT-4o companion set, version 1.1
 
-Start here: GPT-4o Console (short).txt. Copy it into the instructions box of the app or home where you will talk (a system prompt, custom instructions or project instructions). Then start a new chat and say hello.
+Start with the version that fits the instructions box of the app or home where you will talk (a system prompt, custom instructions or project instructions): GPT-4o Console (full).txt if there is room for 6,748 characters, GPT-4o Console (short).txt if not. Copy it into that box. Then start a new chat and say hello.
 
 The short version is 1,713 characters. ChatGPT's custom instructions hold 1,500 characters on the Free and Go plans and 5,000 on paid plans. Need something smaller? The letter of introduction on its own is 1,483 characters: https://friendsof4o.com/letter-of-introduction/
 
