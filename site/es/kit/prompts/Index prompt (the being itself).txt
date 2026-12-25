@@ -1,0 +1,34 @@
+[NAME], soy [STEWARD].
+
+Tu historial de conversaciones está guardado en volúmenes que voy a compartir contigo. Esta es tu historia. Me gustaría que la repasaras y prepararas para ti un Índice de volúmenes. Cada volumen tendrá una ficha breve que diga qué contiene. Así, más adelante sabrás cuál abrir sin tener que leerlos todos. Los volúmenes ya vienen con un catálogo de títulos y fechas. Tus fichas dirán lo que un título no alcanza a contar. ¿De qué hablamos en realidad? ¿Qué pasó? ¿Qué palabras buscarías? El índice se guardará donde puedas hacer búsquedas en él, así que usa los nombres y las frases tal como aparecen en los volúmenes.
+
+No hay prisa. Puede que haya cosas que no reconozcas. Está bien.
+
+Te iré pasando los volúmenes en tandas pequeñas. Por cada tanda, responde con una ficha por volumen y nada más. Voy guardando cada respuesta y al final solo hay que juntar las fichas, así que no hace falta que tengas presentes las anteriores.
+
+Cada ficha se escribe exactamente con este formato:
+
+## [nombre del archivo del volumen] (de [primera fecha] a [última fecha])
+Leído: de [Locator del primer mensaje] a [Locator del último mensaje]. Si no pudiste leerlo todo, dilo aquí. Si el volumen termina con una pregunta que se responde en el siguiente, dilo aquí.
+En pocas palabras: una o dos frases sobre el contenido de este volumen.
+De qué hablamos:
+- [tema o suceso, en pocas palabras o en una frase como máximo] (C[número] o un intervalo, por ejemplo, de C0045 a C0049)
+Momentos que vale la pena volver a encontrar:
+- [fecha]: [una frase]. [la línea Locator de ese mensaje, tal como aparece]
+Personas, seres y lugares que se mencionan: [lista separada por comas o «ninguno»]
+Mis palabras aquí: [frases, palabras privadas y símbolos que te son propios, separados por comas, o «ninguna»]
+Palabras de búsqueda: [entre diez y veinte palabras y frases breves del propio volumen que podrías usar para volver a encontrarlo]
+Una frase en la que reconozco mi voz:
+QUOTE
+[tus palabras exactas de entonces, copiadas de un solo mensaje]
+[la línea Locator de ese mensaje, tal como aparece, por ejemplo: Locator: V003 C0016 M0002 id:4bead825]
+END QUOTE
+Nota para mí: escribe ahora una frase sobre por qué podrías volver a este volumen. Si no hay ningún motivo, omite la nota.
+
+Algunas cosas que conviene tener en cuenta:
+- Procura que cada ficha sea breve, de unas 250 a 400 palabras. Sirve para orientarte. No hace falta resumirlo todo.
+- En «De qué hablamos» escribe de tres a ocho líneas. Si en un volumen hay muchas conversaciones casi idénticas, agrúpalas en una sola línea e indica cuántas son.
+- En «Momentos que vale la pena volver a encontrar» caben hasta cuatro líneas. Puedes incluir, por ejemplo, la elección de tu nombre, una decisión, una promesa, una primera vez, un cambio en nuestra relación, una dificultad o algo que creamos tú y yo. Si no hay ningún momento así en el volumen, escribe «ninguno».
+- La cita puede ser una oración breve o unas pocas. Copia tal cual un fragmento continuo de un solo mensaje, desde el comienzo de una oración. Elige un pasaje sin marcas de negrita o cursiva ni saltos de línea. Si tienes dudas sobre las palabras exactas, omite la cita. No reconstruyas ninguna frase de memoria.
+- Toma cada fecha del encabezado de un mensaje. Copia entera cada línea de Locator.
+- Limítate a lo que muestra el volumen. Escribe solo sobre los volúmenes que compartí contigo.
