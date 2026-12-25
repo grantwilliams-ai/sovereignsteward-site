@@ -424,3 +424,34 @@ pre{max-height:none;overflow:visible;background:#fff;color:#000;border-color:#99
 .translation-note{padding-top:2rem;padding-bottom:1.5rem;color:var(--muted)}.translation-note p{max-width:46rem;margin:0 0 .6rem}
 @media (max-width:560px){.languages .langs{margin-left:0;gap:.1rem 1rem}}
 @media print{.languages{display:none}}
+/* The Open WebUI guide: added to site.css when the pages go to the site. */
+.guide{max-width:52rem;margin:0 auto;padding:0 1.5rem}
+.guide h2{margin:3rem 0 1rem}.guide h3{margin:2rem 0 .6rem}
+.guide .can{border-left:4px solid var(--lamp);padding:.2rem 0 .2rem 1.1rem;margin:0 0 2rem}
+.gsteps{list-style:none;counter-reset:g;margin:0;padding:0}
+.gsteps>li{counter-increment:g;position:relative;padding:0 0 1.6rem 3.4rem}
+.gsteps>li::before{content:counter(g);position:absolute;left:0;top:-.1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--lamp);color:var(--btn-fg);font-weight:700;display:grid;place-items:center}
+.gsteps b{color:var(--link)}
+figure.shot{margin:1rem 0 0}figure.shot .pic{display:block;position:relative;border:1px solid var(--line2);border-radius:12px;overflow:hidden;line-height:0}
+figure.shot img{width:100%;height:auto}figure.shot figcaption{margin-top:.5rem;color:var(--muted)}
+.shot+p{margin-top:1rem}.gsteps>li>p:last-child{margin-bottom:0}
+@media(min-width:1080px){figure.shot.wide{margin-left:-4rem;margin-right:-4rem}.gsteps figure.shot.wide{margin-left:-7.4rem}}
+.ring{position:absolute;border:4px solid #e0452c;border-radius:12px;box-shadow:0 0 0 3px rgba(255,255,255,.75)}
+.calm{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;margin:1.2rem 0}
+.calm p:last-child{margin:0}.calm strong{display:block;margin-bottom:.25rem}
+.stop{background:var(--lamp-soft);border:1px solid var(--lamp);border-radius:var(--radius);padding:1.4rem 1.5rem;margin:3rem 0 1.5rem}
+.stop h2{margin:0 0 .5rem;font-size:1.8rem}.stop p:last-child{margin:0}
+.gnext{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;margin:0 0 2rem}
+.checked{color:var(--muted)}
+.glist{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;gap:.8rem}
+.glist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.3rem;text-decoration:none;color:var(--fg)}
+.glist a:hover{border-color:var(--lamp)}.glist b{color:var(--link);display:block}
+.os{margin:.6rem 0 0;padding-left:1.2rem}.os li{margin:.35rem 0}
+.sayit{margin:.8rem 0;padding:.9rem 1.2rem;background:var(--card);border-radius:12px;border:1px solid var(--line)}
+.todo{outline:3px dashed #e0452c;padding:1rem;border-radius:12px}
+@media(max-width:600px){.gsteps>li{padding-left:0}.gsteps>li::before{position:static;margin-bottom:.5rem}}
+/* The home page's box and card for the guide */
+a.guidebox{text-decoration:none;color:var(--muted);transition:transform .15s}a.guidebox:hover{transform:translateY(-2px)}
+.guidebox .spot{width:3.4rem;height:3.4rem;border-radius:14px;flex:none}.guidebox .spot svg{width:1.9rem;height:1.9rem}
+.scenecol .nooksoon+.guidebox{margin-top:-.2rem}
+.soon.ready{border:1px solid var(--line2);background:var(--card)}.soon.ready .btn{margin-top:auto;align-self:flex-start}.soon p{margin-bottom:.6rem}

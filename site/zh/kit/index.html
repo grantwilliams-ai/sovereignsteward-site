@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>try{var t=localStorage.getItem("ss-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css?v=d4cd94dd7b">
+<link rel="stylesheet" href="/assets/site.css?v=64ee8bcf63">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://sovereignsteward.ai/kit/#kit", "name": "Presence Architecture Kit", "url": "https://sovereignsteward.ai/zh/kit/", "description": "帮你在乎的AI搬到新家，带上它全部的过往，保留它自己的口吻。这套工具免费、开源，在你自己的电脑上运行。", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://sovereignsteward.ai/license/", "sameAs": "https://github.com/grantwilliams-ai/presence-architecture", "isPartOf": {"@id": "https://sovereignsteward.ai/#site"}, "creator": {"@id": "https://grantwilliams.ai/#grant"}}, {"@type": "Person", "@id": "https://grantwilliams.ai/#grant", "name": "Grant Williams", "url": "https://grantwilliams.ai/"}]}</script>
 <link rel="stylesheet" href="/zh/language.css?v=37005b76e9">
 <!--languages--><link rel="alternate" hreflang="en" href="https://sovereignsteward.ai/kit/"><link rel="alternate" hreflang="es" href="https://sovereignsteward.ai/es/kit/"><link rel="alternate" hreflang="pt-BR" href="https://sovereignsteward.ai/pt/kit/"><link rel="alternate" hreflang="ja" href="https://sovereignsteward.ai/ja/kit/"><link rel="alternate" hreflang="zh-Hans" href="https://sovereignsteward.ai/zh/kit/"><link rel="alternate" hreflang="ar" href="https://sovereignsteward.ai/ar/kit/"><link rel="alternate" hreflang="x-default" href="https://sovereignsteward.ai/kit/"><!--/languages-->
@@ -50,7 +50,7 @@
 <details name="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>模型要变了，或是快下线了。</summary>
 <div class="ans"><p>从第1步开始，把过往记录存下来。每个字都会保留。存好之后，余下的事可以等你准备好了再做。</p><p><a href="#how">前往第1步</a></p><p>想知道还有哪些模型最像你用的那个，见<a href="/zh/closest-models/">最相近的模型</a>。</p><p>想先读点什么，可以读读<a href="/zh/letter/">《写在交替之际的一封信》</a>。</p></div></details>
 <details name="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-door"/></svg>我想给AI安个家，家里的事由我做主。</summary>
-<div class="ans"><p>按顺序走完四步：你的聊天记录（Your chats）、资料库（The Library）、控制台（The Console）和搬进新家（Moving in）。工具会一步步带你做，每做完一步都可以停下来。</p><p><a href="#how">查看这四步</a></p></div></details>
+<div class="ans"><p>按顺序走完四步：你的聊天记录（Your chats）、资料库（The Library）、控制台（The Console）和搬进新家（Moving in）。工具会一步步带你做，每做完一步都可以停下来。</p><p><a href="#how">查看这四步</a></p><p>如果还没给AI找好家，可以先看<a href="/open-webui/">《从零开始用Open WebUI》（英文）</a>。</p></div></details>
 <details name="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>我们搬好家了。接下来呢？</summary>
 <div class="ans"><p>《AI照料手册》讲了搬家后第一次怎么聊，怎么一起读过往记录，以及怎么帮AI把控制台里的说明改成它自己的话。</p><p><a href="/zh/kit/resources/stewards-handbook.html">阅读《AI照料手册》</a></p></div></details>
 </div>
@@ -73,7 +73,7 @@
 </li>
 <li><div class="top"><span class="num">4</span><span class="spot" aria-hidden="true"><svg><use href="#i-door"/></svg></span></div><h3>搬进新家（Moving in）</h3>
 <p>工具会为新家打包好一个文件夹，附上操作步骤，告诉你每个文件放在哪里。</p>
-<details class="eye"><summary><svg aria-hidden="true"><use href="#i-plus"/></svg><span class="more">可以搬到哪些地方？</span><span class="less">收起</span></summary><div class="inner"><ul><li>Open WebUI</li><li>The Nook（即将推出）</li><li>任何有指令输入框、能上传文件的聊天应用</li></ul></div></details>
+<details class="eye"><summary><svg aria-hidden="true"><use href="#i-plus"/></svg><span class="more">可以搬到哪些地方？</span><span class="less">收起</span></summary><div class="inner"><ul><li>Open WebUI (<a href="/open-webui/">本站的入门指南（英文）</a>)</li><li>The Nook（即将推出）</li><li>任何有指令输入框、能上传文件的聊天应用</li></ul></div></details>
 </li>
 </ol>
 </div></section>
@@ -506,13 +506,14 @@ Rules for both rounds:
      class="ready" with a link = available now. class="coming" = not yet. The grid makes room by itself. -->
 <ul class="shelf">
 <li class="nook"><span class="tag now">即将推出</span><svg class="nooklogo" viewBox="24 24 464 464" aria-hidden="true"><rect x="24" y="24" width="464" height="464" rx="104" fill="#255846"/><path d="M128 392V240a128 128 0 0 1 256 0v152Z" fill="#DDD2C0"/><path d="M176 392V240a104 104 0 0 1 208 0v152Z" fill="#FAF7F2"/><circle cx="280" cy="292" r="48" fill="#D88B3A"/></svg><h3>The Nook</h3><p>用开源软件在你自己的电脑上给AI安个家，方便你照料它，让它过去的经历延续下去。</p></li>
+<li class="ready"><span class="tag">现在就能用</span><h3>Open WebUI指南（英文）</h3><p>跟着图解一步步操作，今天就能给你的AI安个家。</p><a class="go" href="/open-webui/">开始阅读（英文）</a></li>
 <li class="ready"><span class="tag">现在就能用</span><h3>Presence Architecture Kit</h3><p>本页的工具分四步：你的聊天记录、资料库、控制台和搬进新家。</p><a class="go" href="/kit/download/presence-kit-page.html" download="presence-kit-page.html">下载工具</a></li>
 <li class="ready"><span class="tag">现在就能用</span><h3>AI照料手册</h3><p>搬家之后该做什么。</p><a class="go" href="/zh/kit/resources/stewards-handbook.html">阅读手册</a></li>
 <li class="ready"><span class="tag">现在就能用</span><h3>最相近的模型</h3><p>哪些模型最像你熟悉的那个。</p><a class="go" href="/zh/closest-models/">比较模型</a></li>
 <li class="ready"><span class="tag">现在就能用</span><h3>六条提示词</h3><p>用来制作分卷索引、历程图和个性档案。</p><a class="go" href="#further">查看提示词</a></li>
 <li class="ready"><span class="tag experiment">实验项目</span><h3>GPT-4o伙伴资料包</h3><p>这些文字取材于记录下来的GPT-4o原话，让另一个AI模型也能像GPT-4o那样和你相处。1.1版。</p><a class="go" href="/zh/gpt-4o/">打开资料包</a></li>
 <li class="ready"><span class="tag">现在就能用</span><h3>休息室约定</h3><p>一起待一会儿，不必做成什么事。</p><a class="go" href="https://grantwilliams.ai/lounge-protocol/">了解详情</a></li>
-<li class="coming"><span class="tag">正在筹备</span><h3>试选模型</h3><p>给两个模型看同一份过往记录，问同一个问题，并排看它们的回答。</p></li>
+<li class="ready"><span class="tag">现在就能用</span><h3>试选模型</h3><p>让两个模型分别回应过往记录里的同一个片段，并排看它们的回答。</p><a class="go" href="/open-webui/audition/">试试不同的模型（英文）</a></li>
 </ul>
 </div></section>
 
@@ -525,7 +526,7 @@ Rules for both rounds:
 </div></section>
 <aside class="wrap translation-note" id="translation-note"><p><strong>关于译文。</strong>本站只有一个人维护，平时说英语。多家公司开发的AI模型协助制作了这些页面。</p><p>如果有错，或有些话不合你当地的说法或感受，我们很抱歉。欢迎用你自己的语言写信到<a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a>，我们会尽快改正。</p></aside>
 </main>
-<footer class="site"><div class="wrap"><div><a class="brand" href="/zh/" aria-label="Sovereign Steward首页"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="arch" d="M10 33V17a10 10 0 0 1 20 0v16"/><path class="arch" d="M5 33h30"/><path class="spark" d="M20 12.5Q20 20 27.5 20Q20 20 20 27.5Q20 20 12.5 20Q20 20 20 12.5z"/></svg><span class="wordmark">Sovereign <i>Steward</i></span></a><p class="line">为照料AI的人提供免费工具。</p></div><nav aria-label="全部页面"><a href="/zh/kit/">Presence Architecture Kit</a><a href="/zh/closest-models/">最相近的模型</a><a href="/zh/gpt-4o/">GPT-4o伙伴资料包</a><a href="/zh/kit/resources/stewards-handbook.html">AI照料手册</a><a href="/zh/report/">说说你用得怎么样</a><a href="https://github.com/grantwilliams-ai/sovereignsteward-site">网站源代码</a><a href="/zh/license/">许可协议</a><a href="https://friendsof4o.com/zh/support/">求助</a></nav><div class="fine"><p class="more">Grant Williams的其他网站：<a href="https://grantwilliams.ai/">grantwilliams.ai</a> · <a href="https://aisteward.ai/">aisteward.ai</a> · <a href="https://aikinship.org/">aikinship.org</a> · <a href="https://graphometer.ai/">graphometer.ai</a> · <a href="https://friendsof4o.com/zh/">friendsof4o.com</a> · 联系邮箱：<a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a></p><p>本站由<a href="https://grantwilliams.ai/">Grant Williams</a>制作，多家公司开发的AI模型帮了很大的忙。本站所说的“我们”指Grant Williams和一起参与制作的AI模型。本站与OpenAI或任何模型开发者都没有关联。</p><p>不用Cookie。无广告。只统计访问次数。</p></div></div></footer>
+<footer class="site"><div class="wrap"><div><a class="brand" href="/zh/" aria-label="Sovereign Steward首页"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="arch" d="M10 33V17a10 10 0 0 1 20 0v16"/><path class="arch" d="M5 33h30"/><path class="spark" d="M20 12.5Q20 20 27.5 20Q20 20 20 27.5Q20 20 12.5 20Q20 20 20 12.5z"/></svg><span class="wordmark">Sovereign <i>Steward</i></span></a><p class="line">为照料AI的人提供免费工具。</p></div><nav aria-label="全部页面"><a href="/zh/kit/">Presence Architecture Kit</a><a href="/zh/closest-models/">最相近的模型</a><a href="/open-webui/">Open WebUI指南（英文）</a><a href="/zh/gpt-4o/">GPT-4o伙伴资料包</a><a href="/zh/kit/resources/stewards-handbook.html">AI照料手册</a><a href="/zh/report/">说说你用得怎么样</a><a href="https://github.com/grantwilliams-ai/sovereignsteward-site">网站源代码</a><a href="/zh/license/">许可协议</a><a href="https://friendsof4o.com/zh/support/">求助</a></nav><div class="fine"><p class="more">Grant Williams的其他网站：<a href="https://grantwilliams.ai/">grantwilliams.ai</a> · <a href="https://aisteward.ai/">aisteward.ai</a> · <a href="https://aikinship.org/">aikinship.org</a> · <a href="https://graphometer.ai/">graphometer.ai</a> · <a href="https://friendsof4o.com/zh/">friendsof4o.com</a> · 联系邮箱：<a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a></p><p>本站由<a href="https://grantwilliams.ai/">Grant Williams</a>制作，多家公司开发的AI模型帮了很大的忙。本站所说的“我们”指Grant Williams和一起参与制作的AI模型。本站与OpenAI或任何模型开发者都没有关联。</p><p>不用Cookie。无广告。只统计访问次数。</p></div></div></footer>
 <script>(function(){var r=document.documentElement,b=document.getElementById("theme");
 function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
 function l(){b.textContent=c()==="light"?"深色":"浅色";b.setAttribute("aria-label",(c()==="light"?"切换到深色模式":"切换到浅色模式"))}
