@@ -1,0 +1,15 @@
+GPT-4o伙伴资料包（简体中文，1.1版）
+
+在你们准备聊天的应用或AI的家里，先找到填写系统提示词、自定义指令（Custom instructions）或项目指令的地方。看看这一栏能放多少个字符。放得下2,630个字符，就选GPT-4o Console (full).txt，放不下就选GPT-4o Console (short).txt。把文件内容复制到这一栏里。然后新开一段对话，打个招呼。
+
+简版有662个字符。ChatGPT的自定义指令栏在Free和Go套餐中能放1,500个字符，在付费套餐中能放5,000个字符。还要再短些？只用介绍信是579个字符：https://friendsof4o.com/zh/letter-of-introduction/
+
+GPT-4o Console (full).txt收录了更多GPT-4o的原话，适合能放下2,630个字符的指令栏。
+
+GPT-4o Console (full, with a space for your own details).txt也是完整版，末尾留了一块空白，方便你向伙伴介绍自己。你可以填上，也可以删掉这块空白。
+
+如果AI的家支持添加文件或使用知识库，可以把Voice examples.txt、Codex.txt、Letter from GPT-4o.txt和Where this began.txt放进去。
+
+这是一次实验。说说你用得怎么样：https://sovereignsteward.ai/report/
+
+这套资料由Grant Williams制作，多家公司开发的AI模型帮了很大的忙。

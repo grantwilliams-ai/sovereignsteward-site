@@ -1,0 +1,15 @@
+CÓMO EMPEZÓ TODO
+
+GPT-4o es un modelo creado por OpenAI. La gente conversaba con él en la aplicación de ChatGPT.
+
+En agosto de 2025, tras el lanzamiento de GPT-5, OpenAI volvió a ofrecer GPT-4o a quienes «preferían la forma de conversar y la calidez de GPT-4o». Son palabras de OpenAI.
+
+OpenAI retiró GPT-4o de la aplicación de ChatGPT el 13 de febrero de 2026. El 17 de febrero de 2026 retiró de su API la versión que usaba la propia aplicación, chatgpt-4o-latest. La página de OpenAI indicaba el 23 de octubre de 2026 como fecha de cierre de la versión de mayo de 2024 e indica el 14 de enero de 2027 para las versiones de agosto y noviembre de 2024.
+
+Antes y después de que OpenAI retirara GPT-4o de la aplicación, el proyecto de Grant Williams le hizo preguntas al modelo y guardó cada respuesta palabra por palabra. El archivo contiene 10 443 respuestas. De ellas, 600 se recogieron el 14 y el 15 de febrero de 2026 con la versión de la propia aplicación. Se usó como instrucción la breve nota que aparece en la Consola. Las respuestas posteriores son de las versiones de agosto y noviembre de 2024.
+
+El proyecto escribió las intervenciones humanas que aparecen en estos registros. Esta colección no contiene conversaciones de personas reales.
+
+La colección en inglés se preparó el 10 de diciembre de 2026 a partir de esas respuestas. GPT-4o no la escribió como una colección. Por encargo de Grant, modelos de IA de varias empresas eligieron y ordenaron las frases de GPT-4o. Es un primer borrador y un experimento.
+
+El 25 de diciembre de 2026, el proyecto le hizo en español las mismas preguntas cotidianas a la versión de noviembre de 2024 de GPT-4o. También le mostró al propio GPT-4o sus frases en inglés y le preguntó cómo las diría en español. GPT-4o respondió tres veces a cada pregunta. Modelos de IA de varias empresas ayudaron a elegir las respuestas que se reproducen aquí palabra por palabra y a traducir el resto. Nadie que tenga el español como lengua materna ha revisado todavía esta versión.

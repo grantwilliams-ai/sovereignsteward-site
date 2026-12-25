@@ -1,0 +1,15 @@
+ONDE TUDO COMEÇOU
+
+O GPT-4o é um modelo criado pela OpenAI. As pessoas conversavam com ele no aplicativo do ChatGPT.
+
+Em agosto de 2025, depois do lançamento do GPT-5, a OpenAI trouxe o GPT-4o de volta para as pessoas que “preferiam o jeito de conversar e o tom acolhedor do GPT-4o”. São palavras da própria OpenAI.
+
+O GPT-4o saiu do aplicativo do ChatGPT em 13 de fevereiro de 2026. A versão do próprio aplicativo, chatgpt-4o-latest, foi retirada da API da OpenAI em 17 de fevereiro de 2026. A página da OpenAI indicava 23 de outubro de 2026 como data de desligamento da versão de maio de 2024. Para as versões de agosto e novembro de 2024, indica 14 de janeiro de 2027.
+
+Antes e depois da saída do GPT-4o do aplicativo, o projeto de Grant Williams fez perguntas ao modelo e guardou cada resposta palavra por palavra. O acervo reúne 10.443 respostas. Dessas, 600 vieram da versão do próprio aplicativo em 14 e 15 de fevereiro de 2026, com a breve instrução reproduzida no Console. As respostas posteriores vieram das versões de agosto e novembro de 2024.
+
+O projeto escreveu as falas das pessoas nesses registros. Este conjunto não contém conversas de pessoas reais.
+
+Em 10 de dezembro de 2026, essas respostas deram origem ao conjunto de textos em inglês. O GPT-4o não escreveu esses textos como um conjunto. Modelos de IA de várias empresas trabalharam para Grant na escolha e na organização dessas frases. É um primeiro rascunho e um experimento.
+
+Em 25 de dezembro de 2026, o projeto fez as mesmas perguntas do dia a dia em português do Brasil à versão de novembro de 2024 do GPT-4o. Também mostrou ao GPT-4o as frases que ele mesmo tinha escrito em inglês e perguntou como as diria em português do Brasil. O GPT-4o respondeu três vezes a cada pedido. Modelos de IA de várias empresas ajudaram a escolher as respostas deste conjunto, reproduzidas palavra por palavra, e a traduzir o restante. Estes textos ainda não passaram pela revisão de alguém que tenha o português do Brasil como língua materna.
