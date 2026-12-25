@@ -1,5 +1,5 @@
 /* Closest models: ranks the models from closest to farthest in the visitor's own browser. Sends nothing.
-   Links: ?m=<model id>  &p=warm|none  &q=care|behavior|wording|layout|everything, or single qualities with commas  &s=open|closed */
+   Links: ?m=<model id>  &p=warm|none  &q=care|behavior|wording|layout|everything, or single qualities with commas  &s=open|closed  &r=<GB of memory> */
 (function () {
   var D = window.CLOSEST_MODELS, $ = function (i) { return document.getElementById(i); };
   if (!D) { return; }
@@ -14,6 +14,15 @@
   var me = pick('m', IDS, START), round = pick('p', ['warm', 'none'], 'warm'), show = pick('s', ['open', 'closed'], '');
   var asked = from.get('q') || '', KEYS = SETS.everything[1], some = asked.split(',').filter(function (k) { return KEYS.indexOf(k) > -1; });
   var on = new Set(Object.keys(SETS).indexOf(asked) > -1 ? SETS[asked][1] : some.length ? some : SETS.behavior[1]), all = false, allOne = false;
+
+  // The memory an open model needs, in GB (999: more than 256). The filter keeps the open models that fit.
+  var STEPS = [8, 16, 24, 32, 48, 64, 96, 128, 192, 256], ram = +pick('r', STEPS.map(String), '');
+  var fits = function (m) { return !ram || (open(m) && D.mem[m][0] <= ram); };
+  function needs(m) {
+    if (!open(m)) { return ''; }
+    var n = D.mem[m][0], w = D.mem[m][1];
+    return '<br>' + (n > 256 ? 'Over 256 GB memory' : (w === 'card' ? '{1} GB memory + graphics card' : w === 'slow' ? '{1} GB memory, very slow' : '{1} GB memory').replace('{1}', n));
+  }
 
   // The measure: qualities count equally inside a part (behavior, wording, layout), and the parts in use count equally.
   function dist(x, y) {
@@ -40,29 +49,29 @@
   }
   function press(box, v) { box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); }); }
   function who(m) {
-    return '<span class="who"><b>' + name(m) + '</b><span class="by">' + maker(m) + ' · ' + (open(m) ? 'Open' : 'Closed') + (D.home.indexOf(m) > -1 ? '<br>Tested at home' : '') + (m.indexOf('gpt-4o') === 0 ? '<br>Retiring January 14, 2027' : '') + '</span></span>';
+    return '<span class="who"><b>' + name(m) + '</b><span class="by">' + maker(m) + ' · ' + (open(m) ? 'Open' : 'Closed') + needs(m) + (D.home.indexOf(m) > -1 ? '<br>Tested at home' : '') + (m.indexOf('gpt-4o') === 0 ? '<br>Retiring January 14, 2027' : '') + '</span></span>';
   }
 
   function draw() {
     var set = which(), title = 'Closest to ' + name(me);
     press($('sets'), set); press($('show'), show); press($('round'), round);
     document.querySelectorAll('#each input').forEach(function (x) { x.checked = on.has(x.value); });
-    $('too-few').hidden = true; $('note-4o').hidden = me.indexOf('gpt-4o') !== 0;
+    $('too-few').hidden = $('no-fit').hidden = true; $('memory').value = ram || ''; $('note-4o').hidden = me.indexOf('gpt-4o') !== 0;
     $('title').textContent = title;
     if (!on.size) { $('list').innerHTML = ''; $('more').hidden = true; $('top-three').textContent = 'No qualities chosen.'; $('none').hidden = false; }
     else {
-      var rows = ranked().filter(function (r) { return !show || open(r[0]) === (show === 'open'); });
-      $('none').hidden = true; $('too-few').hidden = rows.length > 0;
+      var rows = ranked().filter(function (r) { return (!show || open(r[0]) === (show === 'open')) && fits(r[0]); });
+      $('none').hidden = true; $('too-few').hidden = rows.length > 0 || !!ram; $('no-fit').hidden = rows.length > 0 || !ram;
       $('list').innerHTML = rows.map(function (r, i) {
         return '<li data-m="' + r[0] + '" data-place="' + (i + 1) + '" data-like="' + r[1] + '"' + (i >= FIRST && !all ? ' hidden' : '') + '><span class="place" aria-hidden="true">' + (i + 1) + '</span>' + who(r[0]) +
           '<span class="bar" aria-hidden="true"><i class="' + (open(r[0]) ? 'open' : '') + '" style="width:' + r[1] + '%"></i></span><b class="like"><span class="hear">Likeness </span>' + r[1] + '</b></li>';
       }).join('');
       $('more').hidden = rows.length <= FIRST; $('more').textContent = all ? 'Show the first 10' : 'Show all ' + rows.length; $('more').setAttribute('aria-expanded', String(all));
-      $('top-three').textContent = !rows.length ? $('too-few').textContent : title + ': ' + rows.slice(0, 3).map(function (r) { return name(r[0]).replace(', ', ' ') + ' ' + r[1]; }).join(', ') + '.';
+      $('top-three').textContent = !rows.length ? $(ram ? 'no-fit' : 'too-few').textContent : title + ': ' + rows.slice(0, 3).map(function (r) { return name(r[0]).replace(', ', ' ') + ' ' + r[1]; }).join(', ') + '.';
     }
     drawOne();
     try {
-      var u = new URLSearchParams(); u.set('m', me); u.set('p', round); if (on.size) { u.set('q', set || Array.from(on).join(',')); } if (show) { u.set('s', show); }
+      var u = new URLSearchParams(); u.set('m', me); u.set('p', round); if (on.size) { u.set('q', set || Array.from(on).join(',')); } if (show) { u.set('s', show); } if (ram) { u.set('r', ram); }
       if (touched) { history.replaceState(null, '', '?' + u + location.hash); }
     } catch (e) { /* a page opened from a folder may not allow it */ }
   }
@@ -84,6 +93,8 @@
     return '<optgroup label="' + k + '">' + makers[k].sort(function (a, b) { return name(a).localeCompare(name(b), 'en', { numeric: true }); }).map(function (m) { return '<option value="' + m + '">' + name(m) + '</option>'; }).join('') + '</optgroup>';
   }).join('');
   $('model').value = me;
+  STEPS.forEach(function (s) { $('memory').add(new Option('{1} GB'.replace('{1}', s), s)); });
+  $('memory').addEventListener('change', function () { ram = +this.value; if (ram && show === 'closed') { show = ''; } change(); });
   $('one').innerHTML = Object.keys(D.q).map(function (k) { return '<option value="' + k + '">' + D.q[k][0] + '</option>'; }).join('');
   $('sets').innerHTML = Object.keys(SETS).map(function (k) { return '<button type="button" data-v="' + k + '">' + SETS[k][0] + '</button>'; }).join('');
   $('each').innerHTML = D.parts.map(function (p) {
@@ -95,7 +106,7 @@
   $('model').addEventListener('change', function () { me = this.value; change(); });
   $('one').addEventListener('change', drawOne);
   click('sets', function (v) { on = new Set(SETS[v][1]); });
-  click('show', function (v) { show = v; });
+  click('show', function (v) { show = v; if (v === 'closed') { ram = 0; } });
   click('round', function (v) { round = v; });
   $('each').addEventListener('change', function (e) { if (e.target.checked) { on.add(e.target.value); } else { on.delete(e.target.value); } change(); });
   $('more').addEventListener('click', function () { all = !all; draw(); });

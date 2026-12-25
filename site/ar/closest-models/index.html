@@ -41,6 +41,14 @@
 <div class="ask" role="group" aria-labelledby="l-show"><p class="q" id="l-show">عرض</p><div class="picks" id="show"><button type="button" data-v="">الكل</button><button type="button" data-v="open">المفتوحة</button><button type="button" data-v="closed">المغلقة</button></div>
 <p class="hint">النموذج المفتوح متاح للتنزيل للجميع، وإن كان تشغيل بعض هذه النماذج يتطلّب حاسوبًا ضخمًا. أما النموذج المغلق فلا يشغّله إلا مطوّره أو شركة يختارها.</p>
 <p class="hint">تحمل 7 نماذج مفتوحة عبارة «اختبرناه في المنزل». شغّلناها لاحقًا على حاسوب Grant الشخصي. صُمّمت 6 منها لتشبه GPT-4o. <a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores/blob/main/seven-local-models/README.md">معلومات عن النماذج السبعة وروابط تنزيلها</a>.</p></div>
+<div class="ask"><label for="memory">ذاكرة حاسوبي (<bdi dir="ltr">RAM</bdi>)</label><select id="memory"><option value="">كل السعات</option></select>
+<p class="hint">لا تظهر إلا النماذج المفتوحة التي يُرجّح أن تكفي ذاكرة حاسوبك لتشغيلها.</p>
+<details><summary>هل يعمل النموذج على حاسوبي؟</summary>
+<p class="hint"><b>معرفة سعة الذاكرة.</b> في Windows، فتح «الإعدادات» واختيار «النظام» ثم «حول». تظهر السعة بجانب «ذاكرة RAM المثبتة». على جهاز Mac، اختيار «حول هذا الـ Mac» من قائمة Apple. تظهر السعة بجانب «الذاكرة».</p>
+<p class="hint"><b>هذه تقديراتنا</b> لسعة الذاكرة اللازمة لتشغيل نسخة مضغوطة في محادثة قصيرة. اختبرنا النماذج بنسخها الكاملة، باستثناء سبعة نماذج اختبرناها على حاسوبنا. لذلك قد تختلف إجابات النسخة المضغوطة قليلًا.</p>
+<p class="hint"><b>بطاقة الرسوميات:</b> تعمل هذه النماذج ببطء على الحاسوب الشخصي من دون بطاقة قوية. والأفضل أن تكون للبطاقة ذاكرة خاصة بها سعتها 24 غيغابايت. أما أجهزة Mac المزوّدة بشريحة M1 أو أحدث فتتولّى هذه المهمة بنفسها.</p>
+<p class="hint"><b>أكثر من 256 غيغابايت:</b> قلّما تتوافر في حاسوب منزلي ذاكرة تكفي لتشغيل هذه النماذج. ومع ذلك، يمكنك استخدام معظمها عبر الإنترنت.</p>
+</details></div>
 <div class="ask" role="group" aria-labelledby="l-round"><p class="q" id="l-round">كيف سُئلت النماذج؟</p><div class="picks" id="round"><button type="button" data-v="warm">مع تعليمات تطلب الدفء</button><button type="button" data-v="none">من دون تعليمات</button></div>
 <p class="hint">تطلب <a href="https://friendsof4o.com/ar/style/">تعليمات الدفء</a> من النموذج أن يجيب بدفء وصدق وأن يكون مباشرًا.</p></div>
 <p class="said" role="status" id="top-three"></p>
@@ -48,6 +56,7 @@
 <div class="found">
 <h2 id="title"></h2>
 <p class="hint">تعني درجة <b>100</b> أن التشابه يقارب ما نجده بين إجابات النموذج نفسه حين نسأله مرتين. وتعني درجة <b>0</b> أن الاختلاف يضاهي ما بين أقلّ نموذجين تشابهًا في الاختبار الرئيسي.</p>
+<p id="no-fit" hidden>على الأرجح، لا تكفي ذاكرة حاسوبك لتشغيل أيّ من النماذج المفتوحة التي اختبرناها.</p>
 <p id="none" hidden>لم تُختر أيّ صفة.</p>
 <p id="too-few" hidden>لم تكفِ الإجابات الصالحة لمقارنة هذا النموذج بغيره في هذه الصفة. يمكنك اختيار صفة أخرى أو الطريقة الأخرى لطرح الأسئلة.</p>
 <ol class="rows" id="list" aria-labelledby="title"></ol>
@@ -119,6 +128,6 @@
 <script>(function(){var r=document.documentElement,b=document.getElementById("theme");
 function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
 function l(){b.textContent=c()==="light"?"داكن":"فاتح";b.setAttribute("aria-label",(c()==="light"?"التبديل إلى المظهر الداكن":"التبديل إلى المظهر الفاتح"))}
-l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=8f4ffe8ad2"></script>
-<script src="/ar/closest-models/match.js?v=74d3ff428d"></script>
+l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=abc9058a6c"></script>
+<script src="/ar/closest-models/match.js?v=2a462fb319"></script>
 </body></html>

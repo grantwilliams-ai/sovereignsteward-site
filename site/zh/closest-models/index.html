@@ -41,6 +41,14 @@
 <div class="ask" role="group" aria-labelledby="l-show"><p class="q" id="l-show">显示</p><div class="picks" id="show"><button type="button" data-v="">全部</button><button type="button" data-v="open">开放</button><button type="button" data-v="closed">未开放</button></div>
 <p class="hint">开放：谁都能下载，不过有些模型需要配置很高的电脑才能运行。未开放：只有开发者或开发者指定的公司能运行。</p>
 <p class="hint">在家测试：我们后来在Grant自己的电脑上运行了7个开放模型。其中6个是为了像GPT-4o而做的。<a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores/blob/main/seven-local-models/README.md">这7个模型的介绍和下载地址</a>。</p></div>
+<div class="ask"><label for="memory">我的电脑内存</label><select id="memory"><option value="">不限内存大小</option></select>
+<p class="hint">只显示你的电脑应该能运行的开放模型。</p>
+<details><summary>模型能在我的电脑上运行吗？</summary>
+<p class="hint"><b>查看电脑的内存大小。</b>在Windows上，打开“设置”，依次选择“系统”和“系统信息”，查看“机带RAM”。在Mac上，打开苹果菜单，选择“关于本机”，查看“内存”。</p>
+<p class="hint"><b>这些数字是我们估算的</b>，针对的是压缩版模型和较短的对话。除了在家里测试的7个模型，我们测试时用的都是完整版，所以压缩版的回答可能略有不同。</p>
+<p class="hint"><b>显卡：</b>如果PC的显卡性能不够强，这些模型运行起来就会很慢。显卡最好自带24 GB显存。较新的Mac（搭载M1或后续芯片）本身就能完成这些运算。</p>
+<p class="hint"><b>超过256 GB：</b>几乎没有家用电脑能运行这么大的模型。其中大多数仍然可以在线使用。</p>
+</details></div>
 <div class="ask" role="group" aria-labelledby="l-round"><p class="q" id="l-round">这些问题是怎么问的</p><div class="picks" id="round"><button type="button" data-v="warm">加温暖指令</button><button type="button" data-v="none">不加指令</button></div>
 <p class="hint"><a href="https://friendsof4o.com/zh/style/">温暖指令</a>要求模型回答时温暖、诚实、直接。</p></div>
 <p class="said" role="status" id="top-three"></p>
@@ -48,6 +56,7 @@
 <div class="found">
 <h2 id="title"></h2>
 <p class="hint">相似度为<b>100</b>，大致就像把同一个模型测两次，比较两次的结果。相似度为<b>0</b>，两者的差别就和主测试中最不像的两个模型一样大。</p>
+<p id="no-fit" hidden>按我们的估算，测试过的开放模型都需要更多内存。</p>
 <p id="none" hidden>还没选择特质。</p>
 <p id="too-few" hidden>这个模型可用的回答太少，没法比较这项特质。可以换一项特质，或换用另一种提问方式。</p>
 <ol class="rows" id="list" aria-labelledby="title"></ol>
@@ -119,6 +128,6 @@
 <script>(function(){var r=document.documentElement,b=document.getElementById("theme");
 function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
 function l(){b.textContent=c()==="light"?"深色":"浅色";b.setAttribute("aria-label",(c()==="light"?"切换到深色模式":"切换到浅色模式"))}
-l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=8f4ffe8ad2"></script>
-<script src="/zh/closest-models/match.js?v=b547bf130b"></script>
+l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=abc9058a6c"></script>
+<script src="/zh/closest-models/match.js?v=7484b1d4e2"></script>
 </body></html>

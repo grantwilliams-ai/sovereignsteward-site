@@ -40,6 +40,14 @@
 <div class="ask" role="group" aria-labelledby="l-show"><p class="q" id="l-show">Mostrar</p><div class="picks" id="show"><button type="button" data-v="">Todos</button><button type="button" data-v="open">Abiertos</button><button type="button" data-v="closed">Cerrados</button></div>
 <p class="hint">Cualquiera puede descargar un modelo abierto, aunque algunos requieren una computadora muy potente. Solo quienes crearon un modelo cerrado o la empresa que elijan pueden ejecutarlo.</p>
 <p class="hint">Probados en casa: siete modelos abiertos que ejecutamos más tarde en la propia computadora de Grant. Seis de ellos se diseñaron para parecerse a GPT-4o. <a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores/blob/main/seven-local-models/README.md">Más sobre los siete modelos y dónde descargarlos</a>.</p></div>
+<div class="ask"><label for="memory">Mi computadora tiene</label><select id="memory"><option value="">Cualquier cantidad de memoria</option></select>
+<p class="hint">Muestra solo los modelos abiertos que deberían caber en tu computadora.</p>
+<details><summary>¿Funcionará en mi computadora?</summary>
+<p class="hint"><b>Consulta cuánta memoria tienes.</b> En Windows, ve a Configuración > Sistema > Acerca de y busca «RAM instalada». En una Mac, abre el menú Apple, elige «Acerca de esta Mac» y busca «Memoria».</p>
+<p class="hint"><b>Estas son nuestras estimaciones</b> para una versión comprimida y una conversación breve. En la prueba usamos las versiones completas de todos los modelos salvo los siete que probamos en casa. Por eso, una versión comprimida podría responder de forma algo distinta.</p>
+<p class="hint"><b>Tarjeta gráfica:</b> en una PC, estos modelos son lentos sin una tarjeta gráfica potente. Lo ideal es que la tarjeta tenga 24 GB de memoria propia. Una Mac reciente (con chip M1 o posterior) se encarga de esta tarea por sí sola.</p>
+<p class="hint"><b>Más de 256 GB:</b> estos modelos son demasiado grandes para casi cualquier computadora de casa. Aun así, puedes usar la mayoría en línea.</p>
+</details></div>
 <div class="ask" role="group" aria-labelledby="l-round"><p class="q" id="l-round">Cómo se les preguntó a los modelos</p><div class="picks" id="round"><button type="button" data-v="warm">Con una instrucción que pide calidez</button><button type="button" data-v="none">Sin instrucción previa</button></div>
 <p class="hint"><a href="https://friendsof4o.com/es/style/">La instrucción</a> pide que el modelo responda con calidez, honestidad y franqueza.</p></div>
 <p class="said" role="status" id="top-three"></p>
@@ -47,6 +55,7 @@
 <div class="found">
 <h2 id="title"></h2>
 <p class="hint"><b>100</b> significa que los modelos se parecen más o menos tanto como dos respuestas de un mismo modelo a la misma pregunta. <b>0</b> significa que difieren tanto como los dos modelos menos parecidos de la prueba principal.</p>
+<p id="no-fit" hidden>Ninguno de los modelos abiertos que probamos debería caber en tu computadora.</p>
 <p id="none" hidden>No has elegido ninguna cualidad.</p>
 <p id="too-few" hidden>No hubo suficientes respuestas válidas para comparar este modelo con los demás en esta cualidad. Elige otra cualidad o la otra forma de preguntar.</p>
 <ol class="rows" id="list" aria-labelledby="title"></ol>
@@ -118,6 +127,6 @@
 <script>(function(){var r=document.documentElement,b=document.getElementById("theme");
 function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
 function l(){b.textContent=c()==="light"?"Oscuro":"Claro";b.setAttribute("aria-label",(c()==="light"?"Cambiar al modo oscuro":"Cambiar al modo claro"))}
-l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=8f4ffe8ad2"></script>
-<script src="/es/closest-models/match.js?v=b4b1533c90"></script>
+l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=abc9058a6c"></script>
+<script src="/es/closest-models/match.js?v=44da41735c"></script>
 </body></html>

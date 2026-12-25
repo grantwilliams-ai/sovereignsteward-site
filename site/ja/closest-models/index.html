@@ -41,6 +41,14 @@
 <div class="ask" role="group" aria-labelledby="l-show"><p class="q" id="l-show">表示</p><div class="picks" id="show"><button type="button" data-v="">すべて</button><button type="button" data-v="open">公開</button><button type="button" data-v="closed">非公開</button></div>
 <p class="hint">「公開」は誰でもダウンロードできるモデルです。動かすのに非常に大規模なコンピューターが必要なものもあります。「非公開」は開発元か、開発元が選んだ企業だけが動かせるモデルです。</p>
 <p class="hint">「自宅でテスト」とある7つのオープンモデルは、最初の検査のあと、Grantの自宅のコンピューターで動かしました。このうち6つは、GPT-4oに似せて作られました。<a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores/blob/main/seven-local-models/README.md">7つのモデルの紹介とダウンロード先</a>。</p></div>
+<div class="ask"><label for="memory">コンピューターのメモリ容量</label><select id="memory"><option value="">容量を問わない</option></select>
+<p class="hint">選んだ容量で動かせそうなオープンモデルだけを表示します。</p>
+<details><summary>自分のコンピューターで動く？</summary>
+<p class="hint"><b>メモリ容量を確認します。</b>Windowsでは「設定」→「システム」→「バージョン情報」の順に開き、「実装RAM」を見ます。Macではアップルメニューから「このMacについて」を選び、「メモリ」を見ます。</p>
+<p class="hint"><b>必要なメモリ容量はこのサイトの見積もり</b>で、圧縮版で短い会話をする場合を想定しています。テストでは、手元のコンピューターで試した7種類を除き、圧縮していないモデルを使いました。そのため、圧縮版では回答が少し変わるかもしれません。</p>
+<p class="hint"><b>グラフィックカード：</b>PCでは、高性能なグラフィックカードがないと、これらのモデルの動作が遅くなります。専用メモリが24 GBあるものが最適です。比較的新しいMac（M1以降）では、本体だけでこの処理を行います。</p>
+<p class="hint"><b>メモリ256 GB超：</b>これらのモデルを動かすには、ほとんどの家庭用コンピューターではメモリが足りません。それでも、その大半はオンラインで使えます。</p>
+</details></div>
 <div class="ask" role="group" aria-labelledby="l-round"><p class="q" id="l-round">質問の仕方</p><div class="picks" id="round"><button type="button" data-v="warm">温かみを求める指示文あり</button><button type="button" data-v="none">指示なし</button></div>
 <p class="hint"><a href="https://friendsof4o.com/ja/style/">温かみを求める指示文</a>では、温かく、正直に、率直に答えるよう求めています。</p></div>
 <p class="said" role="status" id="top-three"></p>
@@ -48,6 +56,7 @@
 <div class="found">
 <h2 id="title"></h2>
 <p class="hint"><b>100</b>は、同じモデルに2回質問したときの回答と同じくらい似ているという意味です。<b>0</b>は、最初の検査で比べた中で最も似ていない2つのモデルと同じくらい違うという意味です。</p>
+<p id="no-fit" hidden>テストしたオープンモデルは、どれもこの容量では動かせそうにありません。</p>
 <p id="none" hidden>特徴が選ばれていません。</p>
 <p id="too-few" hidden>この項目では、比較に使える回答が少なく、このモデルをほかのモデルと比べられませんでした。別の項目を選ぶか、質問の仕方を切り替えてください。</p>
 <ol class="rows" id="list" aria-labelledby="title"></ol>
@@ -119,6 +128,6 @@
 <script>(function(){var r=document.documentElement,b=document.getElementById("theme");
 function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
 function l(){b.textContent=c()==="light"?"ダーク":"ライト";b.setAttribute("aria-label",(c()==="light"?"ダークモードに切り替える":"ライトモードに切り替える"))}
-l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=8f4ffe8ad2"></script>
-<script src="/ja/closest-models/match.js?v=ffa475250b"></script>
+l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="/closest-models/data.js?v=abc9058a6c"></script>
+<script src="/ja/closest-models/match.js?v=b443fb9907"></script>
 </body></html>

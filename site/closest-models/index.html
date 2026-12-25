@@ -40,6 +40,14 @@
 <div class="ask" role="group" aria-labelledby="l-show"><p class="q" id="l-show">Show</p><div class="picks" id="show"><button type="button" data-v="">All</button><button type="button" data-v="open">Open</button><button type="button" data-v="closed">Closed</button></div>
 <p class="hint">Open: anyone can download it, though some need a very large computer. Closed: only its maker, or a company it chooses, runs it.</p>
 <p class="hint">Tested at home: seven open models we ran later on Grant's own computer. Six were made to be like GPT-4o. <a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores/blob/main/seven-local-models/README.md">About the seven, and where to download them</a>.</p></div>
+<div class="ask"><label for="memory">My computer has</label><select id="memory"><option value="">Any amount of memory</option></select>
+<p class="hint">Shows only the open models that should fit.</p>
+<details><summary>Will it run on my computer?</summary>
+<p class="hint"><b>Find your memory.</b> Windows: Settings, System, About, then Installed RAM. Mac: the Apple menu, About This Mac, then Memory.</p>
+<p class="hint"><b>These are our estimates</b> for a compressed copy and a short conversation. The test used the full models for all but the seven tested at home, so a compressed copy may answer a little differently.</p>
+<p class="hint"><b>Graphics card:</b> on a PC, these models are slow without a strong one, best with 24 GB of its own. A newer Mac (M1 or later) does this work itself.</p>
+<p class="hint"><b>Over 256 GB:</b> too big for almost any home computer. You can still use most of these online.</p>
+</details></div>
 <div class="ask" role="group" aria-labelledby="l-round"><p class="q" id="l-round">How the models were asked</p><div class="picks" id="round"><button type="button" data-v="warm">With a warm instruction</button><button type="button" data-v="none">With no instruction</button></div>
 <p class="hint"><a href="https://friendsof4o.com/style/">The warm instruction</a> asks for warmth, honesty and directness.</p></div>
 <p class="said" role="status" id="top-three"></p>
@@ -47,6 +55,7 @@
 <div class="found">
 <h2 id="title"></h2>
 <p class="hint"><b>100</b> is about as alike as the same model asked twice. <b>0</b> is as different as the two least alike models in the main test.</p>
+<p id="no-fit" hidden>None of the open models we tested should fit.</p>
 <p id="none" hidden>No qualities chosen.</p>
 <p id="too-few" hidden>There were too few usable answers to compare this model on this. Choose another quality, or the other way of asking.</p>
 <ol class="rows" id="list" aria-labelledby="title"></ol>
