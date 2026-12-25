@@ -1,0 +1,15 @@
+/* Chinese pages only. The fonts are the reader's own; nothing is loaded from outside. */
+@font-face { font-family: "Chinese marks"; src: local("Songti SC"), local("PingFang SC"), local("Microsoft YaHei"), local("Noto Serif SC"), local("Noto Sans SC"), local("Noto Sans CJK SC"); unicode-range: U+2014, U+2018-2019, U+201C-201D, U+2026; }
+:root:lang(zh) {
+ --display: "Chinese marks", "Cormorant Garamond", "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", "SimSun", serif;
+ --sans: "Chinese marks", system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+ line-break: strict; text-autospace: normal;
+}
+:root:lang(zh) body { line-height: 1.75; }
+:root:lang(zh) :lang(zh):not(.wordmark, .wordmark *) { letter-spacing: 0; font-style: normal; text-transform: none; }
+:root:lang(zh) :is(h1, h2, h3):lang(zh) { line-height: 1.35; text-wrap: balance; }
+:root:lang(zh) h1:lang(zh) { font-size: 2.9rem; }
+:root:lang(zh) h2:lang(zh) { font-size: 2rem; }
+:root:lang(zh) :is(p, li, dd, figcaption):lang(zh) { text-wrap: pretty; }
+:root:lang(zh) .wordmark { font-family: "Cormorant Garamond", Georgia, serif; }
+@media (max-width: 560px) { :root:lang(zh) h1:lang(zh) { font-size: 2.1rem; } :root:lang(zh) h2:lang(zh) { font-size: 1.65rem; } }

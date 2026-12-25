@@ -1,0 +1,14 @@
+/* Japanese pages only. The fonts are the reader's own; nothing is loaded from outside. */
+:root:lang(ja) {
+ --display: "Cormorant Garamond", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", serif;
+ --sans: system-ui, "Hiragino Sans", "Yu Gothic Medium", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+ line-break: strict;
+}
+:root:lang(ja) body { line-height: 1.75; }
+:root:lang(ja) :lang(ja):not(.wordmark, .wordmark *) { letter-spacing: 0; font-style: normal; text-transform: none; }
+:root:lang(ja) :is(h1, h2, h3):lang(ja) { line-height: 1.35; text-wrap: balance; word-break: auto-phrase; }
+:root:lang(ja) h1:lang(ja) { font-size: 2.9rem; }
+:root:lang(ja) h2:lang(ja) { font-size: 2rem; }
+:root:lang(ja) :is(p, li, dd, figcaption):lang(ja) { text-wrap: pretty; }
+:root:lang(ja) .wordmark { font-family: "Cormorant Garamond", Georgia, serif; }
+@media (max-width: 560px) { :root:lang(ja) h1:lang(ja) { font-size: 2.1rem; } :root:lang(ja) h2:lang(ja) { font-size: 1.65rem; } }

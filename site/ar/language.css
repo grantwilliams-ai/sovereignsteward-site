@@ -1,0 +1,20 @@
+/* Arabic pages only. The fonts are the reader's own; nothing is loaded from outside. */
+:root:lang(ar) {
+ --mono: "IBM Plex Mono", system-ui, "SF Arabic", "Segoe UI", "Noto Sans Arabic", "Geeza Pro", Tahoma, sans-serif;
+ --display: "Cormorant Garamond", "SF Arabic", "Segoe UI", "Noto Naskh Arabic", "Geeza Pro", "Noto Sans Arabic", Tahoma, serif;
+ --sans: system-ui, "SF Arabic", "Segoe UI", "Noto Sans Arabic", "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif;
+ }
+:root:lang(ar) body { line-height: 1.8; }
+:root:lang(ar) :lang(ar):not(.wordmark, .wordmark *) { letter-spacing: 0; font-style: normal; text-transform: none; }
+:root:lang(ar) :is(h1, h2, h3):lang(ar) { line-height: 1.45; text-wrap: balance; }
+:root:lang(ar) h1:lang(ar) { font-size: 2.9rem; }
+:root:lang(ar) h2:lang(ar) { font-size: 2rem; }
+:root:lang(ar) :is(p, li, dd, figcaption):lang(ar) { text-wrap: pretty; }
+:root:lang(ar) .wordmark { font-family: "Cormorant Garamond", Georgia, serif; }
+@media (max-width: 560px) { :root:lang(ar) h1:lang(ar) { font-size: 2.1rem; } :root:lang(ar) h2:lang(ar) { font-size: 1.65rem; } }
+:root:lang(ar) [lang]:not(:lang(ar)), :root:lang(ar) :is(code, pre, .wordmark) { direction: ltr; unicode-bidi: isolate; }
+:root:lang(ar) .brand { direction: ltr; }
+/* hidden words: the page would grow to the left if they stood far outside it */
+:root:lang(ar) :is(.skip:not(:focus), .hp) { inset-inline-start: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* pictures with rings on them: the places are measured from the left */
+:root:lang(ar) .pic { direction: ltr; }

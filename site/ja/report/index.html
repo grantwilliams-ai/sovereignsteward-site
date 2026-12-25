@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>試した感想を送る｜Sovereign Steward</title>
+<meta name="description" content="どのツールもまだ実験段階です。届いた感想をもとに改良していきます。">
+<meta property="og:title" content="試した感想を送る｜Sovereign Steward">
+<meta property="og:description" content="どのツールもまだ実験段階です。届いた感想をもとに改良していきます。">
+<meta property="og:image" content="https://sovereignsteward.ai/assets/share.png">
+<meta property="og:url" content="https://sovereignsteward.ai/ja/report/">
+<link rel="canonical" href="https://sovereignsteward.ai/ja/report/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("ss-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=d4cd94dd7b">
+<link rel="stylesheet" href="/ja/language.css?v=9257b6bde2">
+<!--languages--><link rel="alternate" hreflang="en" href="https://sovereignsteward.ai/report/"><link rel="alternate" hreflang="es" href="https://sovereignsteward.ai/es/report/"><link rel="alternate" hreflang="pt-BR" href="https://sovereignsteward.ai/pt/report/"><link rel="alternate" hreflang="ja" href="https://sovereignsteward.ai/ja/report/"><link rel="alternate" hreflang="zh-Hans" href="https://sovereignsteward.ai/zh/report/"><link rel="alternate" hreflang="ar" href="https://sovereignsteward.ai/ar/report/"><link rel="alternate" hreflang="x-default" href="https://sovereignsteward.ai/report/"><!--/languages-->
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.200 9a2 2 0 0 0 1.700 3h11a2 2 0 0 0 1.700-3L14 9V3"/><path d="M7.300 15h9.400"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500" stroke-width="2.300"/></symbol></defs></svg><a class="skip" href="#main">本文へ移動</a>
+<!--languages--><nav class="languages" aria-label="言語"><div class="wrap"><a class="note-link" href="#translation-note">AIの力を借りて翻訳しました。間違いにお気づきですか？</a><span class="langs"><a href="/report/" lang="en" hreflang="en">English</a><a href="/es/report/" lang="es" hreflang="es">Español</a><a href="/pt/report/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ja/report/" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/zh/report/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ar/report/" lang="ar" hreflang="ar">العربية</a></span></div></nav><!--/languages-->
+<header class="site"><div class="wrap"><div class="brandrow"><a class="brand" href="/ja/" aria-label="Sovereign Stewardのホーム"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="arch" d="M10 33V17a10 10 0 0 1 20 0v16"/><path class="arch" d="M5 33h30"/><path class="spark" d="M20 12.5Q20 20 27.5 20Q20 20 20 27.5Q20 20 12.5 20Q20 20 20 12.5z"/></svg><span class="wordmark">Sovereign <i>Steward</i></span></a><span class="exp"><svg aria-hidden="true"><use href="#i-flask"/></svg>実験的な試み</span></div><nav class="main" aria-label="サイト内メニュー"><a href="/ja/#tools">資料・ツール一覧</a><a href="https://friendsof4o.com/ja/support/">相談先</a></nav><button type="button" class="theme" id="theme"></button></div></header>
+<main id="main">
+<div class="hero slim"><div class="wrap reportgrid">
+<div class="aside">
+<svg class="bigspot" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22h60a6 6 0 0 1 6 6v36a6 6 0 0 1-6 6H40L24 84V70H12a6 6 0 0 1-6-6V28a6 6 0 0 1 6-6z" style="fill:var(--lamp-soft)"/><path d="M20 38h34M20 50h44"/><path style="fill:var(--lamp);stroke:none" d="M76 7Q76 20 89 20Q76 20 76 33Q76 20 63 20Q76 20 76 7z"/></svg>
+<h1><em>試した感想</em>を送る</h1>
+<p class="lede">どのツールもまだ実験段階です。届いた感想をもとに改良していきます。</p>
+<ul class="ticks" style="display:grid;gap:.5rem"><li><svg aria-hidden="true"><use href="#i-check"/></svg>送った文章と送信時刻を保存します。</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>IPアドレスやブラウザーの情報は保存しません。</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>感想は1年間保管したあと、削除します。</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>私的な会話や、人の名前がわかるものは書かないでください。</li></ul>
+</div>
+<div class="formcard">
+<form id="f" method="post" action="/api/report" novalidate>
+<label for="what">何を試しましたか？</label>
+<select id="what" name="what"><option value="Presence Architecture Kit">Presence Architecture Kit</option><option value="GPT-4o companion set">GPT-4oらしさを伝えるセット</option><option value="Steward&#x27;s Handbook">AIの世話をする人のハンドブック</option><option value="Closest models">よく似たモデルを探す</option><option value="Something else">その他</option></select>
+<label for="where">どのモデルや居場所を使いましたか？<span class="m">（任意）</span></label><input type="text" id="where" name="where" maxlength="200">
+<label for="worked">うまくいったことは？</label><textarea id="worked" name="worked" maxlength="4000"></textarea>
+<label for="didnt">うまくいかなかったことや、違和感があったことは？</label><textarea id="didnt" name="didnt" maxlength="4000"></textarea>
+<label for="reach">連絡先<span class="m">（任意）</span></label><input type="text" id="reach" name="reach" maxlength="200">
+<div class="hp" aria-hidden="true" inert><label for="website">この欄には何も入力しないでください</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other"></div>
+<p style="margin:1.5rem 0 0"><button class="btn" type="submit">送信</button></p>
+<p class="under"><a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a>宛てにメールで送ることもできます。</p>
+<p id="said" role="status"></p>
+<p style="margin:0"><button type="button" class="btn ghost small" id="copy" hidden>書いた感想をコピー</button></p>
+</form>
+</div>
+</div></div>
+<aside class="wrap translation-note" id="translation-note"><p><strong>この翻訳について</strong>　このサイトの運営者は一人で、普段使う言葉は英語です。各ページの作成には、複数の企業のAIモデルの力を借りました。</p><p>間違いや、お住まいの地域の言葉遣いや感覚にそぐわないところがあれば、申し訳ありません。<a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a>までお知らせください。普段お使いの言葉でかまいません。できるだけ早く直します。</p></aside>
+</main>
+<footer class="site"><div class="wrap"><div><a class="brand" href="/ja/" aria-label="Sovereign Stewardのホーム"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="arch" d="M10 33V17a10 10 0 0 1 20 0v16"/><path class="arch" d="M5 33h30"/><path class="spark" d="M20 12.5Q20 20 27.5 20Q20 20 20 27.5Q20 20 12.5 20Q20 20 20 12.5z"/></svg><span class="wordmark">Sovereign <i>Steward</i></span></a><p class="line">AIの世話をする人に向けた無料ツール</p></div><nav aria-label="ページ一覧"><a href="/ja/kit/">Presence Architecture Kit</a><a href="/ja/closest-models/">よく似たモデルを探す</a><a href="/ja/gpt-4o/">GPT-4oらしさを伝えるセット</a><a href="/ja/kit/resources/stewards-handbook.html">AIの世話をする人のハンドブック</a><a href="/ja/report/">試した感想を送る</a><a href="https://github.com/grantwilliams-ai/sovereignsteward-site">サイトのソースコード</a><a href="/ja/license/">ライセンス</a><a href="https://friendsof4o.com/ja/support/">相談先</a></nav><div class="fine"><p class="more">Grant Williamsのほかのサイト：<a href="https://grantwilliams.ai/">grantwilliams.ai</a>・<a href="https://aisteward.ai/">aisteward.ai</a>・<a href="https://aikinship.org/">aikinship.org</a>・<a href="https://graphometer.ai/">graphometer.ai</a>・<a href="https://friendsof4o.com/ja/">friendsof4o.com</a>　連絡先：<a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a></p><p><a href="https://grantwilliams.ai/">Grant Williams</a>が、複数の企業のAIモデルから多くの助けを借りて作りました。このサイトの英語版で「We」とあるのは、Grant Williamsと、一緒に作業するAIモデルのことです。OpenAIを含め、どのモデルの開発元とも提携関係はありません。</p><p>Cookieも広告も使いません。集計するのは訪問回数だけです。</p></div></div></footer>
+<script>(function(){var r=document.documentElement,b=document.getElementById("theme");
+function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
+function l(){b.textContent=c()==="light"?"ダーク":"ライト";b.setAttribute("aria-label",(c()==="light"?"ダークモードに切り替える":"ライトモードに切り替える"))}
+l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script>(function(){var f=document.getElementById("f"),said=document.getElementById("said"),cp=document.getElementById("copy");
+function val(n){return f.elements[n].value.trim()}
+function text(){return "What I tried: "+val("what")+"\nModel or home: "+val("where")+"\n\nWhat worked:\n"+val("worked")+"\n\nWhat did not:\n"+val("didnt")+"\n\nReach me: "+val("reach")}
+function clearSent(sent){var kept=false;["what","where","worked","didnt","reach","website"].forEach(function(n){var el=f.elements[n];if(val(n)===sent[n]){if(el.tagName==="SELECT"){var d=0;for(var i=0;i<el.options.length;i++){if(el.options[i].defaultSelected)d=i}el.selectedIndex=d}else{el.value=el.defaultValue}}else kept=true});return kept}
+function notSent(){said.textContent="送信されませんでした。このフォームはまだ送信先につながっていないため、何も保存されていません。";cp.hidden=false}
+function unsure(){said.textContent="感想が届いたかどうか確認できませんでした。入力内容はこのまま残るので、もう一度試す前にコピーしておけます。";cp.hidden=false}
+f.addEventListener("submit",function(e){e.preventDefault();if(!val("worked")&&!val("didnt")){said.textContent="まず、2つの入力欄のどちらかに何か書いてください。";return}
+ said.textContent="送信中";var sb=f.querySelector("button[type=submit]");sb.disabled=true;var on=function(){sb.disabled=false};var b={what:val("what"),where:val("where"),worked:val("worked"),didnt:val("didnt"),reach:val("reach"),website:val("website")};
+ fetch("/api/report",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(function(r){return r.json().then(function(j){on();if(r.ok&&j.ok){var kept=clearSent(b);said.textContent=kept?"送信しました。ありがとうございます。送信中に書き足した内容は入力欄に残っています。":"送信しました。ありがとうございます。";cp.hidden=true}else if(r.status===501&&j.reason==="not-connected"){notSent()}else if(r.status===429||r.status===400){said.textContent=r.status===429?"この1時間に多くの感想が届きました。1時間後にもう一度お試しください。":"送信されませんでした。入力欄を確認して、もう一度お試しください。";cp.hidden=false}else unsure()},function(){on();unsure()})}).catch(function(){on();unsure()})});
+function fallback(t){var a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}document.body.removeChild(a);said.textContent=ok?"コピーしました。":"ブラウザーがこのページからのコピーを許可しませんでした。書いた内容は上の入力欄に残っています。自分で選択してコピーしてください。"}
+cp.addEventListener("click",function(){var t=text();if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){said.textContent="コピーしました。" },function(){fallback(t)})}else fallback(t)});
+})();</script>
+<script>(function(){try{var pre={"gpt-4o":"GPT-4o companion set","closest-models":"Closest models"}[new URLSearchParams(location.search).get("tool")];if(pre){var w=document.getElementById("what");for(var i=0;i<w.options.length;i++){w.options[i].defaultSelected=(w.options[i].value===pre);}w.value=pre;}}catch(e){}})();</script>
+</body></html>
