@@ -23,15 +23,15 @@
       p[1].forEach(function (k) { if (on.has(k) && k in x && k in y) { s += (x[k] - y[k]) * (x[k] - y[k]); n++; } });
       if (n) { v.push(s / n); }
     });
-    return Math.sqrt(v.reduce(function (a, b) { return a + b; }, 0) / v.length);
+    return v.length ? Math.sqrt(v.reduce(function (a, b) { return a + b; }, 0) / v.length) : NaN;
   }
   function middle(a) { a.sort(function (x, y) { return x - y; }); var n = a.length; return n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2; }
-  // 100: the usual gap between two halves of one model's own answers. 0: the gap between the two least alike models.
+  // 100: the usual gap between two halves of one model's own answers. 0: the gap between the two least alike models. Both come from the 34 of the main test only.
   function ranked() {
     var full = D.z[round][0], a = D.z[round][1], b = D.z[round][2], far = 0;
-    var near = middle(IDS.map(function (m) { return dist(a[m], b[m]); }));
-    IDS.forEach(function (x, i) { IDS.slice(i + 1).forEach(function (y) { far = Math.max(far, dist(full[x], full[y])); }); });
-    return IDS.filter(function (m) { return m !== me; }).map(function (m) { return [m, dist(full[me], full[m])]; })
+    var near = middle(D.base.map(function (m) { return dist(a[m], b[m]); }));
+    D.base.forEach(function (x, i) { D.base.slice(i + 1).forEach(function (y) { far = Math.max(far, dist(full[x], full[y])); }); });
+    return IDS.filter(function (m) { return m !== me; }).map(function (m) { return [m, dist(full[me], full[m])]; }).filter(function (r) { return !isNaN(r[1]); })
       .sort(function (x, y) { return x[1] - y[1]; })
       .map(function (r) { return [r[0], Math.round(Math.max(0, Math.min(100, 100 * (far - r[1]) / (far - near))))]; });
   }
@@ -40,25 +40,25 @@
   }
   function press(box, v) { box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); }); }
   function who(m) {
-    return '<span class="who"><b>' + name(m) + '</b><span class="by">' + maker(m) + ' · ' + (open(m) ? 'Open' : 'Closed') + (m.indexOf('gpt-4o') === 0 ? '<br>Retiring January 14, 2027' : '') + '</span></span>';
+    return '<span class="who"><b>' + name(m) + '</b><span class="by">' + maker(m) + ' · ' + (open(m) ? 'Open' : 'Closed') + (D.home.indexOf(m) > -1 ? '<br>Tested at home' : '') + (m.indexOf('gpt-4o') === 0 ? '<br>Retiring January 14, 2027' : '') + '</span></span>';
   }
 
   function draw() {
     var set = which(), title = 'Closest to ' + name(me);
     press($('sets'), set); press($('show'), show); press($('round'), round);
     document.querySelectorAll('#each input').forEach(function (x) { x.checked = on.has(x.value); });
-    $('note-4o').hidden = me.indexOf('gpt-4o') !== 0;
+    $('too-few').hidden = true; $('note-4o').hidden = me.indexOf('gpt-4o') !== 0;
     $('title').textContent = title;
     if (!on.size) { $('list').innerHTML = ''; $('more').hidden = true; $('top-three').textContent = 'No qualities chosen.'; $('none').hidden = false; }
     else {
       var rows = ranked().filter(function (r) { return !show || open(r[0]) === (show === 'open'); });
-      $('none').hidden = true;
+      $('none').hidden = true; $('too-few').hidden = rows.length > 0;
       $('list').innerHTML = rows.map(function (r, i) {
         return '<li data-m="' + r[0] + '" data-place="' + (i + 1) + '" data-like="' + r[1] + '"' + (i >= FIRST && !all ? ' hidden' : '') + '><span class="place" aria-hidden="true">' + (i + 1) + '</span>' + who(r[0]) +
           '<span class="bar" aria-hidden="true"><i class="' + (open(r[0]) ? 'open' : '') + '" style="width:' + r[1] + '%"></i></span><b class="like"><span class="hear">Likeness </span>' + r[1] + '</b></li>';
       }).join('');
       $('more').hidden = rows.length <= FIRST; $('more').textContent = all ? 'Show the first 10' : 'Show all ' + rows.length; $('more').setAttribute('aria-expanded', String(all));
-      $('top-three').textContent = title + ': ' + rows.slice(0, 3).map(function (r) { return name(r[0]).replace(', ', ' ') + ' ' + r[1]; }).join(', ') + '.';
+      $('top-three').textContent = !rows.length ? $('too-few').textContent : title + ': ' + rows.slice(0, 3).map(function (r) { return name(r[0]).replace(', ', ' ') + ' ' + r[1]; }).join(', ') + '.';
     }
     drawOne();
     try {
