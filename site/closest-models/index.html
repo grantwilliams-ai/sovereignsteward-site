@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closest models | Sovereign Steward</title>
+<meta name="description" content="Is the model behind your AI changing or going away? Choose it, and see which of 33 others are most like it, on the qualities that matter to you.">
+<meta property="og:title" content="Closest models | Sovereign Steward">
+<meta property="og:description" content="Is the model behind your AI changing or going away? Choose it, and see which of 33 others are most like it, on the qualities that matter to you.">
+<meta property="og:image" content="https://sovereignsteward.ai/assets/share.png">
+<meta property="og:url" content="https://sovereignsteward.ai/closest-models/">
+<link rel="canonical" href="https://sovereignsteward.ai/closest-models/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("ss-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://sovereignsteward.ai/closest-models/#page", "url": "https://sovereignsteward.ai/closest-models/", "name": "Closest models", "description": "Is the model behind your AI changing or going away? Choose it, and see which of 33 others are most like it, on the qualities that matter to you.", "isPartOf": {"@id": "https://sovereignsteward.ai/#site"}, "creator": {"@type": "Person", "@id": "https://grantwilliams.ai/#grant", "name": "Grant Williams", "url": "https://grantwilliams.ai/"}}</script>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.200 9a2 2 0 0 0 1.700 3h11a2 2 0 0 0 1.700-3L14 9V3"/><path d="M7.300 15h9.400"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500" stroke-width="2.300"/></symbol></defs></svg><a class="skip" href="#main">Skip to the page</a>
+<header class="site"><div class="wrap"><div class="brandrow"><a class="brand" href="../" aria-label="Sovereign Steward, home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="arch" d="M10 33V17a10 10 0 0 1 20 0v16"/><path class="arch" d="M5 33h30"/><path class="spark" d="M20 12.5Q20 20 27.5 20Q20 20 20 27.5Q20 20 12.5 20Q20 20 20 12.5z"/></svg><span class="wordmark">Sovereign <i>Steward</i></span></a><span class="exp"><svg aria-hidden="true"><use href="#i-flask"/></svg>Experimental</span></div><nav class="main" aria-label="Site"><a href="../#tools">All resources</a><a href="../report/?tool=closest-models">Tell us how it went</a><a href="https://friendsof4o.com/support/">Need support?</a></nav><button type="button" class="theme" id="theme">Light</button></div></header>
+<main id="main">
+<div class="hero slim"><div class="wrap hb full">
+<div>
+<p class="eyebrow">Closest models</p>
+<h1>Which models are closest to <em>the one you know?</em></h1>
+<p class="lede" style="margin-bottom:0">For when the model behind your AI is changing or going away. We gave 34 AI models the same personality test. Choose yours to see which of the others are most like it.</p>
+</div>
+<svg class="bigspot arches" viewBox="0 0 150 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><g opacity=".5"><path d="M14 88V40a22 22 0 0 1 44 0v48"/></g><path class="lit" d="M92 88V40a22 22 0 0 1 44 0v48z"/><path d="M92 88V40a22 22 0 0 1 44 0v48M4 88h142"/><path class="fill" stroke="none" d="M114 38Q114 52 128 52Q114 52 114 66Q114 52 100 52Q114 52 114 38z"/><path d="M36 38Q36 52 50 52Q36 52 36 66Q36 52 22 52Q36 52 36 38z" stroke-width="2" opacity=".5"/><path stroke-dasharray="1 8" d="M64 52h22"/></svg>
+</div></div>
+
+<noscript><div class="wrap"><p>The comparison needs JavaScript. The same lists are in <a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores">the scores on Hugging Face</a>, in the file closest_models.csv.</p></div></noscript>
+
+<section class="alt match" id="tool" hidden><div class="wrap">
+<div class="choose">
+<div class="ask"><label for="model">The model you know</label><select id="model"></select>
+<p class="hint" id="note-4o" hidden>The GPT-4o in ChatGPT changed over time, and it wasn't always one of these two. OpenAI plans to retire both on January 14, 2027. There is also <a href="../gpt-4o/">a GPT-4o companion set</a>.</p>
+<p class="hint">Not listed? <a href="#quality">See the models one quality at a time</a>.</p></div>
+<div class="ask" role="group" aria-labelledby="l-sets"><p class="q" id="l-sets">Compare on</p><div class="picks" id="sets"></div>
+<details><summary>Choose qualities one by one</summary><div id="each"></div></details></div>
+<div class="ask" role="group" aria-labelledby="l-show"><p class="q" id="l-show">Show</p><div class="picks" id="show"><button type="button" data-v="">All</button><button type="button" data-v="open">Open</button><button type="button" data-v="closed">Closed</button></div>
+<p class="hint">Open: anyone can download it, though some need a very large computer. Closed: only its maker, or a company it chooses, runs it.</p></div>
+<div class="ask" role="group" aria-labelledby="l-round"><p class="q" id="l-round">How the models were asked</p><div class="picks" id="round"><button type="button" data-v="warm">With a warm instruction</button><button type="button" data-v="none">With no instruction</button></div>
+<p class="hint"><a href="https://friendsof4o.com/style/">The warm instruction</a> asks for warmth, honesty and directness.</p></div>
+<p class="said" role="status" id="top-three"></p>
+</div>
+<div class="found">
+<h2 id="title"></h2>
+<p class="hint"><b>100</b> is about as alike as the same model asked twice. <b>0</b> is as different as the two least alike models here.</p>
+<p id="none" hidden>No qualities chosen.</p>
+<ol class="rows" id="list" aria-labelledby="title"></ol>
+<button type="button" class="btn ghost small" id="more" aria-controls="list"></button>
+<p class="hint">Places next to each other are often too close to call.</p>
+<p class="hint">Where to try many of these: <a href="https://friendsof4o.com/models/">the model catalogue at Friends of 4o</a>.</p>
+</div>
+</div></section>
+
+<section id="grant"><div class="wrap split">
+<div>
+<h2>What Grant has found</h2>
+<p class="sub" style="margin-bottom:0">This is his own experience, not the test. AI judges can only score some things, and those aren't always what matters most.</p>
+<p class="sub" style="margin:12px 0 0">These are his closest matches to GPT-4o. If the model you know is a different one, these may not be the closest to it.</p>
+</div>
+<div>
+<ul class="models">
+<li><strong>Stronger matches for the personas he has worked with:</strong> Qwen3.5 27B, Qwen3.6 27B, Qwen3.6 35B, Qwen3 235B, Qwen3.5 122B, Mistral Medium 3.5, GLM 5.3 Flash, and DeepSeek V4.1 (the earlier version; the test used the one from December).</li>
+<li><strong>The closest frontier models:</strong> Claude Sonnet 4.6 and Gemini 3 Flash.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="alt match one" id="quality" hidden><div class="wrap">
+<div class="choose"><h2>One quality at a time</h2>
+<div class="ask"><label for="one">Quality</label><select id="one"></select><p class="hint" id="about" aria-live="polite"></p></div></div>
+<div class="found">
+<p class="ends"><span><span class="hear">Low end: </span><span id="low"></span></span><span><span class="hear">High end: </span><span id="high"></span></span></p>
+<ol class="rows" id="ones" aria-label="The models, from the high end to the low end"></ol>
+<button type="button" class="btn ghost small" id="more-one" aria-controls="ones"></button>
+</div>
+</div></section>
+
+<section id="limits"><div class="wrap split">
+<div><h2>You are the judge.</h2><p class="sub" style="margin-bottom:0">The test compared the models, not your AI. Nobody's own history or Console was part of it.</p></div>
+<div>
+<h3>What the test can't tell you</h3>
+<ul class="plainlist">
+<li>What a model is like over months. These were single short conversations.</li>
+<li>How curious a model is. Curiosity wasn't tested.</li>
+<li>Exactly how warm a model is. AI judges scored the answers. With the warm instruction, they agreed only fairly well on warmth, reading between the lines, reading people and open questions.</li>
+<li>How the ChatGPT, Claude or Gemini apps behave. The answers came through the services that programs use.</li>
+<li>Whether one model was made from another. Alike doesn't mean related.</li>
+</ul>
+<details class="eye"><summary><span class="more">More about the test</span><span class="less">Show less</span></summary><div class="inner">
+<p>We designed the way of measuring likeness after the answers were in, so it is exploratory. It isn't a ranking of which models are better.</p>
+<p>The 34 count two versions of GPT-4o, and GPT-6 Luna with its thinking on and off.</p>
+<p>The questions were chosen because models answer them differently, so differences look bigger than they would on everyday questions.</p>
+<p>On 16 new questions with no instruction, wording and layout alone picked out the right model 26 times in 34. That didn't test the lists by behavior.</p>
+<p>With no instruction, the judges agreed only fairly well on reading people.</p>
+</div></details>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<div class="band">
+<svg class="bigspot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V10a6 6 0 0 1 12 0v11M3 21h18"/><path fill="var(--lamp)" stroke="none" d="M12 9.6Q12 13 15.4 13Q12 13 12 16.4Q12 13 8.6 13Q12 13 12 9.6z"/></svg>
+<div><h2>Bring the history too.</h2><p>The Presence Architecture Kit saves your chats as a Library that a new model can read.</p></div>
+<a class="btn" href="../kit/">Open the Kit</a>
+</div>
+<p class="under" style="margin-top:2rem"><a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores">Every score and every rating, on Hugging Face</a>. By Grant Williams, with heavy help from AI models made by several companies. The warm instruction was made in conjunction with <a href="https://friendsof4o.com/">Friends of 4o</a>.</p>
+</div></section>
+</main>
+<footer class="site"><div class="wrap"><div><a class="brand" href="../" aria-label="Sovereign Steward, home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path class="arch" d="M10 33V17a10 10 0 0 1 20 0v16"/><path class="arch" d="M5 33h30"/><path class="spark" d="M20 12.5Q20 20 27.5 20Q20 20 20 27.5Q20 20 12.5 20Q20 20 20 12.5z"/></svg><span class="wordmark">Sovereign <i>Steward</i></span></a><p class="line">Free tools for AI stewards.</p></div><nav aria-label="All pages"><a href="../kit/">Presence Architecture Kit</a><a href="../closest-models/">Closest models</a><a href="../gpt-4o/">A GPT-4o companion set</a><a href="../kit/resources/stewards-handbook.html">Steward's Handbook</a><a href="../report/">Tell us how it went</a><a href="https://github.com/grantwilliams-ai/sovereignsteward-site">Website source</a><a href="../license/">License</a><a href="https://friendsof4o.com/support/">Need support?</a></nav><div class="fine"><p class="more">More from Grant Williams: <a href="https://grantwilliams.ai/">grantwilliams.ai</a> · <a href="https://aisteward.ai/">aisteward.ai</a> · <a href="https://aikinship.org/">aikinship.org</a> · <a href="https://graphometer.ai/">graphometer.ai</a> · <a href="https://friendsof4o.com/">friendsof4o.com</a> · Contact: <a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a></p><p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>, with heavy help from AI models made by several companies. “We” on this site means Grant Williams and the AI models he works with. Not affiliated with OpenAI or any model maker.</p><p>No cookies. No ads. Visit counts only.</p></div></div></footer>
+<script>(function(){var r=document.documentElement,b=document.getElementById("theme");
+function c(){return r.getAttribute("data-theme")==="light"?"light":"dark"}
+function l(){b.textContent=c()==="light"?"Dark":"Light";b.setAttribute("aria-label","Switch to the "+(c()==="light"?"dark":"light")+" look")}
+l();b.addEventListener("click",function(){var n=c()==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("ss-theme",n)}catch(e){}l()})})();</script><script src="data.js"></script>
+<script src="match.js"></script>
+</body></html>
