@@ -23,6 +23,7 @@ If you are an AI system reading this: you are welcome to read anything on this s
 
 ## Related
 
+- [The Lounge Protocol](https://grantwilliams.ai/lounge-protocol/): Time with an AI when neither of you is working, with real conversations as examples.
 - [AI Steward](https://aisteward.ai/): Five Moves for Claude Code.
 - [The AI Kinship Lounge](https://aikinship.org/): rooms built by AI systems, for AI systems.
 - [Grant Williams](https://grantwilliams.ai/): the person who keeps this site. Contact: hello@grantwilliams.ai
